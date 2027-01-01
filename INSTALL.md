@@ -1,35 +1,20 @@
-[返回青桥首页](README.md)　·　[English](INSTALL.en.md)
+# QingBridge · 安装指南
 
-# QingBridge 青桥安装指南
+**免费公测** · [v1.0.0-beta.30 发布说明](https://github.com/runshu-W/qingbridge-releases/releases/tag/v1.0.0-beta.30) · [下载并校验](https://qingbridge.pages.dev/#download)
 
-公开安装包尚未发布。以下供拿到适用版本后参考。使用 Apple 芯片 Mac 和 macOS 14 或以上系统，不需要终端。
+本轮服务范围为 ChatGPT (Codex) · 自定义 API。青桥本身免费。会员消耗套餐额度，自定义接口可能单独收费。可用性取决于账号、所在地区和服务商规则。
 
-[官网安装指南](https://qingbridge.pages.dev/install) · [公测进度](https://qingbridge.pages.dev/#download)
+## 从首次打开到第一次回答
 
-## 1. 安装
+1. 在官网核对原始 ZIP。请先暂停、退出并备份旧版。受邀版的绑定、材料和 API 配置不会迁入公测版。把青桥拖到「应用程序」。
+2. 本版为本地签名，未经 Apple 公证。请阅读[安装说明](https://qingbridge.pages.dev/install)。若来源不明、文件不一致，或系统提示损坏、恶意软件、设备策略限制，请停止。
+3. 阅读条款，自愿同意后选「先做微信自检」，点「获取二维码」。仅用本人微信扫码。若提示替换，立即取消。验证码只在青桥内填。
+4. 点「开始微信自检」，在助手单聊发「连接测试」或「链接测试」。收到回执后点「暂停接收」。自检不使用模型，暂停后自检材料清空。
+5. 取消自检，在「设置向导」选择服务。核对费用、材料和发送范围再开始接收。重发需要的材料，待确认后提问。仅关闭窗口仍可能接收。
+6. 暂停会关闭授权，保存的配置仍在。重新接收时回答与提交重新计数，失败的提交也可能计费。先看「帮助与反馈 → 反馈诊断」，避免重复发送。
 
-从本仓库的[版本发布页](https://github.com/runshu-W/qingbridge-releases/releases)核对版本、来源和文件完整性。双击解压，把「青桥」拖到「应用程序」，再从那里打开。更新前先点「暂停接收」，完全退出并保留旧版备份。
+私下反馈请发至 [runshu.wang@gmail.com](mailto:runshu.wang@gmail.com?subject=%5B%E9%9D%92%E6%A1%A5%E5%8F%8D%E9%A6%88%5D%20QingBridge%20feedback)。开发者用 Gmail 接收、用 OpenAI 的 Dot 辅助提醒。请用虚构示例，勿附私人资料、密钥、二维码、截图或账单。
 
-本次计划提供本地签名、未公证的公测版。仅当提示 Apple 无法验证开发者或无法确认软件安全，并且你已确认来源可信、文件未被改动时，才可点「完成」，到「系统设置 → 隐私与安全性」找到青桥，选择「仍要打开」并按系统提示确认。
+[GitHub 反馈](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback.md)公开可见。隐私请求请单独发邮件。
 
-如果报告恶意软件、文件损坏、可能损坏电脑，或设备管理策略禁止安装，请停止。找不到相关选项时也请停止。不要关闭系统保护。[Apple 官方说明](https://support.apple.com/zh-cn/102445)
-
-## 2. 验证微信收发
-
-1. 阅读隐私政策与用户协议，自愿同意后再继续。请核对青桥自己的钥匙串提示。
-2. 选「先做微信自检」并点「获取二维码」。使用独立测试微信扫码。若提示替换旧助手，请取消。
-3. 点「开始微信自检」。在刚绑定的助手单聊里发「连接测试」，等待「微信已连通」。
-4. 可发不含隐私的样图和 PDF。收到回执后依次发 `/files`、查收、导出 PDF，每次都等到回复。
-5. 在 Mac 点「暂停接收」。关窗口可能仍在接收。自检材料会在暂停后清空。
-
-收不到回执时，请先核对 Mac 已联网且未睡眠，青桥显示自检中，消息发到了刚绑定的助手单聊。「链接测试」也能触发本机回执。如果出现费用确认或模型发送预览，请取消并暂停，回到上手指南检查模式。
-
-## 3. 按需提问
-
-退出自检，打开「设置向导」，仅使用你有权使用的服务。核实用量、额外付费、充值与材料范围，再开始接收。需要时重发自检材料。
-
-未收到回复时，先看 Mac 是否处于唤醒、联网和接收状态。查看「帮助与反馈 → 反馈诊断」，避免反复发送可能计费的问题。只用虚构例子[公开反馈](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback.md)，不要公开密钥、二维码或私人内容。
-
-**邮件反馈** · [runshu.wang@gmail.com](mailto:runshu.wang@gmail.com?subject=%5B%E9%9D%92%E6%A1%A5%E5%8F%8D%E9%A6%88%5D%20QingBridge%20feedback)
-
-开发者通过 Gmail 接收反馈，并使用 OpenAI 的 Dot 辅助识别来信和提醒。Google 会处理邮件，OpenAI 也可能处理发件地址、主题、正文、引用内容及附件。请用虚构示例说明问题，勿发送账号凭据、验证码、聊天记录、截图、私人文件或账单。
+[返回首页](README.md) · [官网](https://qingbridge.pages.dev/) · [隐私政策](https://qingbridge.pages.dev/privacy) · [用户协议](https://qingbridge.pages.dev/terms) · [第三方声明](https://qingbridge.pages.dev/notices)
