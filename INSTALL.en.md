@@ -28,4 +28,8 @@ If there is no receipt, check that the Mac is awake and online, self-check is ac
 
 Leave self-check and open **设置向导**. Choose an eligible service, check your plan, extra charges, auto-reload and the sharing scope. Start receiving, then resend samples if needed.
 
-If you see no reply, make sure your Mac is awake, online and receiving. Check **帮助与反馈 → 反馈诊断** before repeating a billable request. Use fictional examples when [reporting an issue](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback-en.md). Never post keys, QR codes or private data.
+If you see no reply, make sure your Mac is awake, online and receiving. Check **帮助与反馈 → 反馈诊断** before repeating a billable request. Use fictional examples when [reporting a public issue](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback-en.md). Never post keys, QR codes or private data.
+
+**Email feedback** · [runshu.wang@gmail.com](mailto:runshu.wang@gmail.com?subject=%5B%E9%9D%92%E6%A1%A5%E5%8F%8D%E9%A6%88%5D%20QingBridge%20feedback)
+
+The developer receives feedback through Gmail and uses OpenAI’s Dot to identify feedback and send private alerts. Google processes incoming email. OpenAI may also process the sender address, subject, message, quoted text and attachments. Use fictional examples. Leave out credentials, verification codes, chat history, screenshots, private files and billing details.

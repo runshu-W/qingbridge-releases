@@ -28,4 +28,8 @@
 
 退出自检，打开「设置向导」，仅使用你有权使用的服务。核实用量、额外付费、充值与材料范围，再开始接收。需要时重发自检材料。
 
-未收到回复时，先看 Mac 是否处于唤醒、联网和接收状态。查看「帮助与反馈 → 反馈诊断」，避免反复发送可能计费的问题。只用虚构例子[反馈](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback.md)，不要公开密钥、二维码或私人内容。
+未收到回复时，先看 Mac 是否处于唤醒、联网和接收状态。查看「帮助与反馈 → 反馈诊断」，避免反复发送可能计费的问题。只用虚构例子[公开反馈](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback.md)，不要公开密钥、二维码或私人内容。
+
+**邮件反馈** · [runshu.wang@gmail.com](mailto:runshu.wang@gmail.com?subject=%5B%E9%9D%92%E6%A1%A5%E5%8F%8D%E9%A6%88%5D%20QingBridge%20feedback)
+
+开发者通过 Gmail 接收反馈，并使用 OpenAI 的 Dot 辅助识别来信和提醒。Google 会处理邮件，OpenAI 也可能处理发件地址、主题、正文、引用内容及附件。请用虚构示例说明问题，勿发送账号凭据、验证码、聊天记录、截图、私人文件或账单。
