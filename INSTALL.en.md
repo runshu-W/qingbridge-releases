@@ -4,6 +4,8 @@
 
 No public installer is available yet. Follow this guide once you have an eligible build. You need Apple silicon and macOS 14 or later. No Terminal commands are needed.
 
+[Setup guide](https://qingbridge.pages.dev/en/install) · [Beta status](https://qingbridge.pages.dev/en/#download)
+
 ## 1. Install
 
 Check the source, version and file integrity against the [release page](https://github.com/runshu-W/qingbridge-releases/releases). Unzip the archive, drag 青桥 to Applications and open it there. Before updating, pause reception, quit the app and keep a backup of the old version.
@@ -19,6 +21,8 @@ Stop if macOS reports malware, damage, a risk of harm to your computer or a devi
 3. Click **开始微信自检** and send `连接测试` in the linked assistant chat. Look for `微信已连通`.
 4. Optionally send a non-sensitive sample photo and PDF. After the receipt, send `/files`, `查收` and `导出 PDF` in turn. Wait for each reply.
 5. Click **暂停接收** on your Mac. Closing the window may leave reception active. Pausing clears self-check materials.
+
+If there is no receipt, check that the Mac is awake and online, self-check is active and you are in the linked assistant chat. The alternate spelling `链接测试` also triggers a local receipt. If a model preview or billing prompt appears, cancel and pause. Check the mode in the setup guide.
 
 ## 3. Ask questions when ready
 

@@ -6,6 +6,8 @@ Send a trip itinerary in a WeChat chat. Ask what to do if it rains on day two, f
 
 [Installation and setup](INSTALL.en.md) · [Send feedback](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback-en.md) · [Releases](https://github.com/runshu-W/qingbridge-releases/releases)
 
+[Website](https://qingbridge.pages.dev/en/) · [WeChat demo](https://qingbridge.pages.dev/en/#demo) · [Draft privacy policy](https://qingbridge.pages.dev/en/privacy) · [Draft terms](https://qingbridge.pages.dev/en/terms)
+
 ## Preparing for public beta
 
 **No public installer is available yet.** This repository currently provides guides and a place for feedback. Avoid unofficial mirrors and third-party installation services.

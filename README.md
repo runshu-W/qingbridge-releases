@@ -6,6 +6,8 @@
 
 [安装与首次连接](INSTALL.md) · [反馈问题](https://github.com/runshu-W/qingbridge-releases/issues/new?template=feedback.md) · [版本发布页](https://github.com/runshu-W/qingbridge-releases/releases)
 
+[中文官网](https://qingbridge.pages.dev/) · [微信对话演示](https://qingbridge.pages.dev/#demo) · [隐私政策草案](https://qingbridge.pages.dev/privacy) · [用户协议草案](https://qingbridge.pages.dev/terms)
+
 ## 公测准备中
 
 目前这里提供说明和反馈入口，**尚未发布公开安装包**。请勿使用来历不明的镜像或代装服务。
